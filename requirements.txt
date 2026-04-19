@@ -1,0 +1,7 @@
+anthropic==0.96.0
+voyageai==0.3.7
+instructor==1.15.1
+python-dotenv==1.2.2
+Pillow==12.2.0
+numpy==2.4.4
+scikit-learn==1.8.0
