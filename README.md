@@ -90,5 +90,5 @@ The tool will then ask you to select a directory containing your images, process
 | Task | Model |
 |------|-------|
 | Tool selection & synthesis | `claude-haiku-4-5` |
-| Image captioning | `claude-sonnet-4-5` |
+| Image captioning | `claude-sonnet-5-6` |
 | Text & image embeddings | `voyage-3` (Voyage AI) |

@@ -9,7 +9,7 @@ from ConvertToolToXml import convert_tools_to_xml
 load_dotenv()
 api_key = os.getenv("ANTHROPIC_API_KEY")
 
-claude = instructor.from_anthropic(anthropic.Anthropic(api_key=api_key))
+claude = instructor.from_anthropic(anthropic.Anthropic(api_key=api_key), mode=instructor.Mode.ANTHROPIC_REASONING_TOOLS)
 
 def claude_decide_tool(user_query: str, chat_history: list[dict]) -> dict:
     
@@ -30,7 +30,7 @@ def claude_decide_tool(user_query: str, chat_history: list[dict]) -> dict:
         """
         
         MAX_TOKENS=4096
-        MODEL="claude-sonnet-4-5"
+        MODEL="claude-sonnet-5-6"
         MESSAGES=[
             {
                 "role": "user",
@@ -68,7 +68,7 @@ def claude_decide_tool(user_query: str, chat_history: list[dict]) -> dict:
         """
 
     MAX_TOKENS=4096
-    MODEL="claude-sonnet-4-5"
+    MODEL="claude-sonnet-5-6"
     MESSAGES=[
         {
             "role": "user",
